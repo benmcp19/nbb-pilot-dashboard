@@ -287,27 +287,145 @@ body { font-family:'Inter',system-ui,sans-serif; background:var(--bg-primary); c
     </div>
   </div>
 
-<!-- ============ PAGE: DATA SOURCES ============ -->
-<div class="page" id="datasources">
-  <h2 class="section-title">Data Sources &mdash; Included Out of the Box</h2>
-  <p class="section-sub">Every Rogo subscription includes access to these institutional-grade data sources &mdash; no separate licenses, no additional cost, all queryable through natural language. For S&amp;P Capital IQ and PitchBook, Rogo provides the most comprehensive subset of each platform available through any AI tool, covering the data points most critical for IB workflows. All other sources below are included with full coverage.</p>
+  <!-- OUR RELATIONSHIP: NBB + ROGO -->
+  <div style="border-top:1px solid var(--border-primary-solid); padding-top:28px; margin-bottom:20px;">
+    <div style="font-size:0.7rem; font-weight:600; color:var(--brand-primary); background:var(--brand-secondary); display:inline-block; padding:4px 10px; border-radius:9999px; margin-bottom:12px;">Our Relationship</div>
+    <h3 style="font-size:1.1rem; font-weight:700; margin-bottom:6px;">Rogo x National Business Brokers</h3>
+    <p style="font-size:0.85rem; color:var(--text-secondary); line-height:1.6; margin-bottom:20px; max-width:700px;">NBB was referred to Rogo by a colleague at Truist Securities, where Rogo is deployed firm-wide. CEO Zach Kuzemka independently confirmed Raymond James &mdash; another NBB reference point &mdash; is also a Rogo client. Here is how the relationship has progressed:</p>
 
-  <div class="grid g3" style="margin-bottom:20px;">
-    <div class="card ds"><img src="logos/capiq.png" alt="S&amp;P Capital IQ" style="width:40px;height:40px;border-radius:var(--radius-md);object-fit:contain;margin-bottom:12px;"><div class="ds-name">S&amp;P Capital IQ</div><div class="ds-desc">Fundamentals, estimates, multiples, market data, and screening across 70,000+ public companies globally.</div></div>
-    <div class="card ds"><img src="logos/pitchbook.png" alt="PitchBook" style="width:40px;height:40px;border-radius:var(--radius-md);object-fit:contain;margin-bottom:12px;"><div class="ds-name">PitchBook</div><div class="ds-desc">Private company profiles, fund data, portfolio companies, PE/VC financing events, and private market intelligence.</div></div>
-    <div class="card ds"><img src="logos/crunchbase.png" alt="Crunchbase" style="width:40px;height:40px;border-radius:var(--radius-md);object-fit:contain;margin-bottom:12px;"><div class="ds-name">Crunchbase</div><div class="ds-desc">Startup and growth-stage company data: funding rounds, investors, acquisitions, IPOs, and organizational hierarchies.</div></div>
-    <div class="card ds"><img src="logos/sec.png" alt="SEC" style="width:40px;height:40px;border-radius:var(--radius-md);object-fit:contain;margin-bottom:12px;"><div class="ds-name">SEC &amp; Global Filings</div><div class="ds-desc">Full-text search across 10-Ks, 10-Qs, 8-Ks, proxy statements, and international filings. AI-powered in-document search and context extraction.</div></div>
-    <div class="card ds"><img src="logos/quartr.png" alt="Earnings Transcripts" style="width:40px;height:40px;border-radius:var(--radius-md);object-fit:contain;margin-bottom:12px;"><div class="ds-name">Earnings Transcripts</div><div class="ds-desc">Searchable transcripts from earnings calls, conference presentations, and investor events. Extract management commentary and guidance instantly.</div></div>
-    <div class="card ds"><img src="logos/dowjones.png" alt="Investor Presentations" style="width:40px;height:40px;border-radius:var(--radius-md);object-fit:contain;margin-bottom:12px;"><div class="ds-name">Investor Presentations</div><div class="ds-desc">Access to quarterly and annual investor presentations, corporate decks, and supplemental materials from public companies.</div></div>
+    <div class="grid g4" style="gap:10px; margin-bottom:20px;">
+      <div style="background:var(--bg-secondary); border-radius:var(--radius-md); padding:14px;">
+        <div style="font-size:0.68rem; font-weight:600; color:var(--brand-primary);">Feb 12</div>
+        <div style="font-size:0.82rem; font-weight:600; margin:3px 0;">Introduction</div>
+        <div style="font-size:0.72rem; color:var(--text-tertiary); line-height:1.4;">Ben meets Eddi, Zach, Gillian. Live demo of PDF-to-Excel, screening, and comps. Core pain points identified.</div>
+      </div>
+      <div style="background:var(--bg-secondary); border-radius:var(--radius-md); padding:14px;">
+        <div style="font-size:0.68rem; font-weight:600; color:var(--brand-primary);">Feb 26</div>
+        <div style="font-size:0.82rem; font-weight:600; margin:3px 0;">POC &amp; Scoping</div>
+        <div style="font-size:0.72rem; color:var(--text-tertiary); line-height:1.4;">Eddi sends 7 use cases + transaction database. Tony joins. DFS extracted in 53 seconds. Eddi: &ldquo;This looks fantastic.&rdquo;</div>
+      </div>
+      <div style="background:var(--bg-secondary); border-radius:var(--radius-md); padding:14px;">
+        <div style="font-size:0.68rem; font-weight:600; color:var(--brand-primary);">Mar 25 &ndash; Apr 8</div>
+        <div style="font-size:0.82rem; font-weight:600; margin:3px 0;">Two-Week Trial</div>
+        <div style="font-size:0.72rem; color:var(--text-tertiary); line-height:1.4;">4/4 users active from day one. 129 queries, 25 Felix email sessions, 22 file exports. Custom skills built for DFS extraction, comps, demographics, LinkedIn content.</div>
+      </div>
+      <div style="background:var(--bg-secondary); border-radius:var(--radius-md); padding:14px;">
+        <div style="font-size:0.68rem; font-weight:600; color:var(--brand-primary);">Apr 8</div>
+        <div style="font-size:0.82rem; font-weight:600; margin:3px 0;">Wrap-Up &amp; Next Steps</div>
+        <div style="font-size:0.72rem; color:var(--text-tertiary); line-height:1.4;">Team unanimous on value. ROI dashboard requested for board. MadeMarket integration confirmed in progress. 3&ndash;5 seats anticipated.</div>
+      </div>
+    </div>
+
+    <div class="kpi-strip" style="grid-template-columns:repeat(4,1fr); gap:10px;">
+      <div class="kpi"><div class="kpi-label">Active Users</div><div class="kpi-val">4 / 4</div><div class="kpi-note">100% adoption from day one</div></div>
+      <div class="kpi"><div class="kpi-label">Total Queries</div><div class="kpi-val">129</div><div class="kpi-note">First week alone</div></div>
+      <div class="kpi"><div class="kpi-label">Felix Email Engagements</div><div class="kpi-val">25+</div><div class="kpi-note">Deep-work agent sessions</div></div>
+      <div class="kpi"><div class="kpi-label">File Exports</div><div class="kpi-val">22</div><div class="kpi-note">17 decks &bull; 3 docs &bull; 2 models</div></div>
+    </div>
   </div>
 
+  <!-- MADEMARKET -->
   <div class="banner">
     <div class="banner-icon"><img src="data:image/png;base64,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" alt=""></div>
-    <div><h3>Your CRM, Email &amp; Internal Files</h3><p>Connect Outlook, OneDrive, SharePoint, and MadeMarket. Rogo maps your internal data alongside institutional sources so deal history, contacts, and documents become part of every research workflow. Felix can search your SharePoint, surface documents, and prep for meetings using your own email history.</p></div>
+    <div><h3>MadeMarket CRM Integration &mdash; In Progress</h3><p>The single most requested feature from NBB. Rogo has engaged directly with MadeMarket&rsquo;s CEO and CTO. An MCP server has been built; integration testing begins this month. Once live, Felix will have direct access to NBB&rsquo;s deal pipeline, contacts, and transaction history &mdash; enabling workflows like pre-trip contact lists, pipeline intelligence, and CRM hygiene automation. As Tony put it: &ldquo;That could be a game changer.&rdquo;</p></div>
+  </div>
+
+</div>
+
+<!-- ============ PAGE: DATA SOURCES ============ -->
+<div class="page" id="datasources">
+
+  <div style="text-align:center; margin-bottom:8px;">
+    <div style="font-size:0.68rem; font-weight:600; color:var(--brand-primary); text-transform:uppercase; letter-spacing:0.06em;">Included on Day One</div>
+  </div>
+  <h2 class="section-title" style="margin-bottom:6px;">Premium Data Sources</h2>
+  <p class="section-sub">No separate licenses required for the core data stack. CapIQ and PitchBook represent the most comprehensive subset available through any AI platform. All other sources included with full coverage.</p>
+
+  <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-bottom:16px;">
+
+    <div class="card" style="padding:22px;">
+      <div style="width:40px; height:40px; border-radius:10px; background:#DC2626; display:flex; align-items:center; justify-content:center; margin-bottom:14px;">
+        <span style="color:white; font-size:0.65rem; font-weight:700; letter-spacing:0.02em;">S&P</span>
+      </div>
+      <div style="font-size:0.88rem; font-weight:600; margin-bottom:6px;">S&P Capital IQ</div>
+      <div style="font-size:0.75rem; color:var(--text-tertiary); line-height:1.5;">Full company financials, broker estimates, multiples, market data, and screening for global public companies. Most comprehensive AI-accessible subset.</div>
+    </div>
+
+    <div class="card" style="padding:22px;">
+      <div style="width:40px; height:40px; border-radius:10px; background:#1C1917; display:flex; align-items:center; justify-content:center; margin-bottom:14px;">
+        <span style="color:white; font-size:0.72rem; font-weight:700;">PB</span>
+      </div>
+      <div style="font-size:0.88rem; font-weight:600; margin-bottom:6px;">PitchBook</div>
+      <div style="font-size:0.75rem; color:var(--text-tertiary); line-height:1.5;">Firmographics, financing history, active investors, fund data, IPO status. Most comprehensive AI-accessible subset of PitchBook data.</div>
+    </div>
+
+    <div class="card" style="padding:22px;">
+      <div style="width:40px; height:40px; border-radius:10px; background:#0288D1; display:flex; align-items:center; justify-content:center; margin-bottom:14px;">
+        <span style="color:white; font-size:0.75rem; font-weight:700;">cb</span>
+      </div>
+      <div style="font-size:0.88rem; font-weight:600; margin-bottom:6px;">Crunchbase</div>
+      <div style="font-size:0.75rem; color:var(--text-tertiary); line-height:1.5;">Full coverage. Company profiles, funding rounds, investors, acquisitions, leadership, news signals. Covers private and early-stage companies globally.</div>
+    </div>
+
+    <div class="card" style="padding:22px;">
+      <div style="width:40px; height:40px; border-radius:10px; background:#0D9488; display:flex; align-items:center; justify-content:center; margin-bottom:14px;">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M3 3h5v5H3V3zm7 0h5v5h-5V3zm-7 7h5v5H3v-5zm7 0h5v5h-5v-5z" fill="white" opacity="0.85"/></svg>
+      </div>
+      <div style="font-size:0.88rem; font-weight:600; margin-bottom:6px;">SEC &amp; International Filings</div>
+      <div style="font-size:0.75rem; color:var(--text-tertiary); line-height:1.5;">Full coverage. 10-K, 10-Q, 8-K, 20-F filings and earnings transcripts. 70+ international exchanges. AI-powered in-document search.</div>
+    </div>
+
+    <div class="card" style="padding:22px;">
+      <div style="width:40px; height:40px; border-radius:10px; background:#2563EB; display:flex; align-items:center; justify-content:center; margin-bottom:14px;">
+        <span style="color:white; font-size:0.88rem; font-weight:700;">Q</span>
+      </div>
+      <div style="font-size:0.88rem; font-weight:600; margin-bottom:6px;">Earnings Transcripts</div>
+      <div style="font-size:0.75rem; color:var(--text-tertiary); line-height:1.5;">Full coverage. Earnings call transcripts with AI-powered search and analysis. Full text, searchable, with inline citations back to the exact sentence.</div>
+    </div>
+
+    <div class="card" style="padding:22px;">
+      <div style="width:40px; height:40px; border-radius:10px; background:#7C3AED; display:flex; align-items:center; justify-content:center; margin-bottom:14px;">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><rect x="2" y="4" width="14" height="10" rx="1.5" fill="white" opacity="0.85"/><path d="M5 7h8M5 10h5" stroke="#7C3AED" stroke-width="1.2" stroke-linecap="round"/></svg>
+      </div>
+      <div style="font-size:0.88rem; font-weight:600; margin-bottom:6px;">Investor Presentations</div>
+      <div style="font-size:0.75rem; color:var(--text-tertiary); line-height:1.5;">Full coverage. Quarterly and annual investor presentations, corporate decks, and supplemental materials from public companies.</div>
+    </div>
+
+  </div>
+
+  <!-- WORKSPACE & CRM INTEGRATIONS -->
+  <div style="font-size:0.72rem; font-weight:600; color:var(--text-tertiary); text-transform:uppercase; letter-spacing:0.06em; margin:28px 0 14px;">Workspace &amp; CRM Integrations</div>
+
+  <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-bottom:24px;">
+
+    <div class="card" style="padding:22px;">
+      <div style="width:40px; height:40px; border-radius:10px; background:#135B44; display:flex; align-items:center; justify-content:center; margin-bottom:14px;">
+        <span style="color:white; font-size:0.68rem; font-weight:700;">MM</span>
+      </div>
+      <div style="font-size:0.88rem; font-weight:600; margin-bottom:6px;">MadeMarket <span style="font-size:0.65rem; font-weight:500; color:var(--chart-3); background:#FEF3C7; padding:2px 6px; border-radius:9999px; margin-left:4px;">Coming Soon</span></div>
+      <div style="font-size:0.75rem; color:var(--text-tertiary); line-height:1.5;">Connect your CRM data alongside Rogo. Search deals, contacts, pipeline, and transaction history. MCP integration in progress with MadeMarket CEO/CTO.</div>
+    </div>
+
+    <div class="card" style="padding:22px;">
+      <div style="width:40px; height:40px; border-radius:10px; background:#0078D4; display:flex; align-items:center; justify-content:center; margin-bottom:14px;">
+        <span style="color:white; font-size:0.68rem; font-weight:700;">OL</span>
+      </div>
+      <div style="font-size:0.88rem; font-weight:600; margin-bottom:6px;">Outlook</div>
+      <div style="font-size:0.75rem; color:var(--text-tertiary); line-height:1.5;">Email search, calendar access, and meeting availability. Felix email agent works directly through your Outlook inbox.</div>
+    </div>
+
+    <div class="card" style="padding:22px;">
+      <div style="width:40px; height:40px; border-radius:10px; background:#0078D4; display:flex; align-items:center; justify-content:center; margin-bottom:14px;">
+        <span style="color:white; font-size:0.68rem; font-weight:700;">SP</span>
+      </div>
+      <div style="font-size:0.88rem; font-weight:600; margin-bottom:6px;">SharePoint / OneDrive</div>
+      <div style="font-size:0.75rem; color:var(--text-tertiary); line-height:1.5;">Connect your SharePoint sites and document libraries. Search and query across internal files, memos, and deal materials.</div>
+    </div>
+
   </div>
 
   <div class="banner" style="background:var(--brand-primary);">
-    <div class="banner-icon" style="background:rgba(255,255,255,0.15);"><img src="data:image/png;base64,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" alt=""></div>
+    <div class="banner-icon" style="background:rgba(255,255,255,0.15);"><svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M11 1L2 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5L11 1z" fill="white" opacity="0.85"/></svg></div>
     <div><h3>Why This Matters for NBB</h3><p>As Zach noted, bringing on new bankers exposes the firm to a much broader universe including private equity. The cost of standalone PitchBook or CapIQ licenses alone exceeds Rogo&rsquo;s price &mdash; and with Rogo, every data source is included. One subscription replaces multiple tools.</p></div>
   </div>
 </div>
@@ -348,25 +466,49 @@ body { font-family:'Inter',system-ui,sans-serif; background:var(--bg-primary); c
   </div>
 
   <!-- ADDITIONAL USE CASES -->
-  <div style="margin-top:32px;">
-    <h2 class="section-title" style="font-size:1.25rem;">Additional Use Cases</h2>
-    <p class="section-sub">Beyond the workflows built specifically for NBB, Rogo solves dozens of common investment banking tasks out of the box.</p>
-    <div class="grid g3">
-      <div class="card" style="padding:16px;"><h3 style="font-size:0.85rem;">Comparable Company Analysis</h3><p>Build full public and private comp sets with trading multiples, growth metrics, and margin profiles in minutes.</p></div>
-      <div class="card" style="padding:16px;"><h3 style="font-size:0.85rem;">Precedent Transaction Analysis</h3><p>Search M&amp;A transactions by sector, size, geography, and deal type. Pull multiples and premiums automatically.</p></div>
-      <div class="card" style="padding:16px;"><h3 style="font-size:0.85rem;">DCF &amp; Valuation Modeling</h3><p>Generate discounted cash flow models and valuation frameworks from financial data with linked assumptions.</p></div>
-      <div class="card" style="padding:16px;"><h3 style="font-size:0.85rem;">CIM &amp; Teaser Drafting</h3><p>Draft confidential information memorandums and one-page teasers from deal data and company profiles.</p></div>
-      <div class="card" style="padding:16px;"><h3 style="font-size:0.85rem;">Management Presentation Prep</h3><p>Build management presentation materials, Q&amp;A prep documents, and meeting briefs from deal files.</p></div>
-      <div class="card" style="padding:16px;"><h3 style="font-size:0.85rem;">Buyer &amp; Investor Outreach</h3><p>Generate qualified buyer lists, draft outreach emails, and track interest across strategic and financial buyers.</p></div>
-      <div class="card" style="padding:16px;"><h3 style="font-size:0.85rem;">Due Diligence Checklists</h3><p>Create comprehensive diligence request lists and track document collection across workstreams.</p></div>
-      <div class="card" style="padding:16px;"><h3 style="font-size:0.85rem;">Market &amp; Industry Research</h3><p>Deep-dive industry reports with TAM sizing, competitive landscape, regulatory overview, and growth drivers.</p></div>
-      <div class="card" style="padding:16px;"><h3 style="font-size:0.85rem;">Earnings Call Analysis</h3><p>Summarize earnings calls, extract guidance changes, and compare management commentary across quarters.</p></div>
-      <div class="card" style="padding:16px;"><h3 style="font-size:0.85rem;">Credit &amp; Debt Analysis</h3><p>Analyze capital structures, debt covenants, leverage ratios, and refinancing scenarios from filings.</p></div>
-      <div class="card" style="padding:16px;"><h3 style="font-size:0.85rem;">Board &amp; Committee Materials</h3><p>Prepare board presentations, fairness opinion summaries, and committee update packages.</p></div>
-      <div class="card" style="padding:16px;"><h3 style="font-size:0.85rem;">Regulatory &amp; Compliance Research</h3><p>Research regulatory requirements, antitrust considerations, and filing obligations for transactions.</p></div>
+  <div style="border-top:1px solid var(--border-primary-solid); padding-top:28px; margin-top:32px;">
+    <div style="font-size:0.7rem; font-weight:600; color:var(--brand-primary); background:var(--brand-secondary); display:inline-block; padding:4px 10px; border-radius:9999px; margin-bottom:12px;">Beyond the Pilot</div>
+    <h3 style="font-size:1.1rem; font-weight:700; margin-bottom:6px;">Additional Use Cases</h3>
+    <p style="font-size:0.85rem; color:var(--text-secondary); line-height:1.6; margin-bottom:20px; max-width:700px;">Beyond the workflows built during the NBB trial, Rogo solves a wide range of investment banking use cases out of the box &mdash; available to every user on day one.</p>
+    <div class="grid g3" style="gap:10px;">
+      <div style="background:var(--bg-secondary); border-radius:var(--radius-md); padding:14px;">
+        <div style="font-size:0.72rem; font-weight:600; color:var(--brand-primary); text-transform:uppercase; letter-spacing:0.04em; margin-bottom:6px;">Pitching &amp; Origination</div>
+        <ul style="font-size:0.78rem; color:var(--text-secondary); line-height:1.7; padding-left:16px; margin:0;">
+          <li>Sell-side pitch book generation</li><li>CIM / CIP drafting &amp; formatting</li><li>Teaser creation</li><li>Management presentation materials</li><li>Buyer universe &amp; acquisition target screening</li><li>Competitive landscape analysis</li><li>Industry market sizing</li>
+        </ul>
+      </div>
+      <div style="background:var(--bg-secondary); border-radius:var(--radius-md); padding:14px;">
+        <div style="font-size:0.72rem; font-weight:600; color:var(--brand-primary); text-transform:uppercase; letter-spacing:0.04em; margin-bottom:6px;">Valuation &amp; Modeling</div>
+        <ul style="font-size:0.78rem; color:var(--text-secondary); line-height:1.7; padding-left:16px; margin:0;">
+          <li>DCF model construction</li><li>LBO modeling &amp; returns analysis</li><li>Public comparable company analysis</li><li>Precedent transaction analysis</li><li>Football field valuation summaries</li><li>Accretion / dilution analysis</li><li>3-statement financial modeling</li>
+        </ul>
+      </div>
+      <div style="background:var(--bg-secondary); border-radius:var(--radius-md); padding:14px;">
+        <div style="font-size:0.72rem; font-weight:600; color:var(--brand-primary); text-transform:uppercase; letter-spacing:0.04em; margin-bottom:6px;">Deal Execution</div>
+        <ul style="font-size:0.78rem; color:var(--text-secondary); line-height:1.7; padding-left:16px; margin:0;">
+          <li>VDR document review &amp; Q&amp;A</li><li>Due diligence tracker creation</li><li>NDA &amp; contract redlining</li><li>Board materials preparation</li><li>Fairness opinion support</li><li>Sources &amp; uses modeling</li><li>Pro forma cap table analysis</li>
+        </ul>
+      </div>
+      <div style="background:var(--bg-secondary); border-radius:var(--radius-md); padding:14px;">
+        <div style="font-size:0.72rem; font-weight:600; color:var(--brand-primary); text-transform:uppercase; letter-spacing:0.04em; margin-bottom:6px;">Research &amp; Intelligence</div>
+        <ul style="font-size:0.78rem; color:var(--text-secondary); line-height:1.7; padding-left:16px; margin:0;">
+          <li>Company deep dives &amp; profiles</li><li>Earnings call transcript analysis</li><li>Sector &amp; industry research</li><li>M&amp;A market trend reports</li><li>Equity research synthesis</li><li>Regulatory filing analysis</li><li>Macro &amp; thematic research</li>
+        </ul>
+      </div>
+      <div style="background:var(--bg-secondary); border-radius:var(--radius-md); padding:14px;">
+        <div style="font-size:0.72rem; font-weight:600; color:var(--brand-primary); text-transform:uppercase; letter-spacing:0.04em; margin-bottom:6px;">Productivity &amp; Workflow</div>
+        <ul style="font-size:0.78rem; color:var(--text-secondary); line-height:1.7; padding-left:16px; margin:0;">
+          <li>Meeting prep from email &amp; calendar</li><li>Daily briefings &amp; scheduled digests</li><li>Email drafting &amp; response management</li><li>Document comparison &amp; redlining</li><li>PDF to Excel extraction</li><li>PowerPoint formatting &amp; revision</li><li>CRM data enrichment &amp; hygiene</li>
+        </ul>
+      </div>
+      <div style="background:var(--bg-secondary); border-radius:var(--radius-md); padding:14px;">
+        <div style="font-size:0.72rem; font-weight:600; color:var(--brand-primary); text-transform:uppercase; letter-spacing:0.04em; margin-bottom:6px;">Marketing &amp; Business Development</div>
+        <ul style="font-size:0.78rem; color:var(--text-secondary); line-height:1.7; padding-left:16px; margin:0;">
+          <li>LinkedIn thought-leadership content</li><li>Newsletter &amp; market commentary</li><li>Competitive marketing audits</li><li>Client communication drafting</li><li>Event announcements &amp; materials</li><li>Contact list building &amp; outreach</li><li>Territory planning &amp; trip prep</li>
+        </ul>
+      </div>
     </div>
   </div>
-
 </div>
 
 <!-- ============ PAGE: USER VALUE ============ -->
@@ -428,7 +570,7 @@ body { font-family:'Inter',system-ui,sans-serif; background:var(--bg-primary); c
     <div class="tl-item"><div class="tl-date">Mar 25</div><div class="tl-title">Trial Kick Off</div><div class="tl-desc">All 4 users activated. Felix, web UI, and email workflows introduced. VDR project initiated with Will. Johnny leads onboarding, sets up 1:1s.</div></div>
     <div class="tl-item"><div class="tl-date">Mar 27</div><div class="tl-title">Will 1:1 &mdash; Use Case Refinement</div><div class="tl-desc">Will shares financial statement requirements, comps feedback, Zach&rsquo;s research request, and Esri question. Johnny commits to demographics, comps, and research shortcuts.</div></div>
     <div class="tl-item"><div class="tl-date">Mar 30</div><div class="tl-title">Shortcuts Deployed</div><div class="tl-desc">Target Market Demographics, Public Comps, and Public Company Deep Dive shortcuts live in NBB workspace.</div></div>
-    <div class="tl-item"><div class="tl-date">Mar 31</div><div class="tl-title">Week 1 Milestone &amp; Will/Eddi Session</div><div class="tl-desc">4/4 active, 64 queries, 25 Felix engagements, 22 exports. Eddi reports using Felix extensively on the road. Will begins mapping DFS line items across brands. Eddi promoting Rogo at JD Power conference.</div></div>
+    <div class="tl-item"><div class="tl-date">Mar 31</div><div class="tl-title">Week 1 Milestone &amp; Will/Eddi Session</div><div class="tl-desc">4/4 active, 129 queries, 25 Felix email engagements, 22 exports. Eddi reports using Felix extensively on the road. Will begins mapping DFS line items across brands. Eddi promoting Rogo at JD Power conference.</div></div>
     <div class="tl-item"><div class="tl-date">Apr 2</div><div class="tl-title">Office Hours</div><div class="tl-desc">Will sends Ford DFS markup. Johnny builds financial extraction skill overnight. Tony shares LinkedIn strategy brief. MadeMarket integration discussed &mdash; team unanimous it would be a &ldquo;game changer.&rdquo; Meeting prep and scheduled tasks demoed live.</div></div>
     <div class="tl-item"><div class="tl-date">Apr 3</div><div class="tl-title">LinkedIn Automation &amp; MadeMarket Update</div><div class="tl-desc">Tony provides detailed content strategy. Rogo delivers competitive audit + draft posts. Ben confirms MadeMarket CEO/CTO engagement and MCP server build.</div></div>
     <div class="tl-item"><div class="tl-date">Apr 6</div><div class="tl-title">Will Check-In</div><div class="tl-desc">Deep discussion on Felix capabilities: hallucination prevention, check figures, memory architecture, and cross-brand financial statement patterns. Will confirms strong senior sentiment. Eddi &ldquo;hyping Rogo up at the conference.&rdquo;</div></div>
@@ -503,7 +645,8 @@ body { font-family:'Inter',system-ui,sans-serif; background:var(--bg-primary); c
         </div>
       </div>
       <div>
-        <label class="cfg-label"><span class="tt" style="border-bottom:none;">Adoption Multiplier <svg width="13" height="13" viewBox="0 0 13 13" fill="none" style="vertical-align:-1px;"><circle cx="6.5" cy="6.5" r="5.5" stroke="var(--text-quaternary)" stroke-width="1.3"/><text x="6.5" y="9.5" text-anchor="middle" font-size="8" font-weight="600" fill="var(--text-quaternary)">?</text></svg><span class="ttp" style="width:300px;">We often see that post-trial, adoption and usage only increases. The average Rogo customer of similar size sees 1.5x&ndash;2.0x adoption from a weekly usage rate post-trial.</span></span></label>
+        <label class="cfg-label" style="display:flex;align-items:center;gap:4px;">Adoption Multiplier
+          <span class="tt" style="border:none;"><svg width="13" height="13" viewBox="0 0 13 13" fill="none"><circle cx="6.5" cy="6.5" r="5.5" stroke="var(--text-quaternary)" stroke-width="1.3"/><text x="6.5" y="9.5" text-anchor="middle" font-size="8" font-weight="600" fill="var(--text-quaternary)">?</text></svg><span class="ttp" style="width:280px;">Post-trial, adoption and usage typically increase as skills improve and new workflows are discovered. The average Rogo customer of similar size sees 1.5x&ndash;2.0x weekly usage rates relative to what was observed during the trial period.</span></span></label>
         <div style="display:flex; gap:4px;">
           <button class="mult-btn" data-mult="1.0" onclick="setMult(1.0)">1.0x</button>
           <button class="mult-btn ab" data-mult="1.2" onclick="setMult(1.2)">1.2x</button>
@@ -534,7 +677,7 @@ body { font-family:'Inter',system-ui,sans-serif; background:var(--bg-primary); c
       </div>
       <div>
         <label class="cfg-label">Rogo Cost / Seat / Year</label>
-        <div style="height:36px;padding:0 12px;display:flex;align-items:center;font-size:0.88rem;font-weight:600;border:1px solid var(--border-secondary-solid);border-radius:var(--radius-md);background:var(--bg-secondary);font-variant-numeric:tabular-nums;color:var(--text-primary);">$6,000</div>
+        <div style="height:36px;padding:0 12px;display:flex;align-items:center;font-size:0.88rem;font-weight:600;border:1px solid var(--border-primary-solid);border-radius:var(--radius-md);background:var(--bg-secondary);font-variant-numeric:tabular-nums;color:var(--text-primary);">$6,000</div>
         <input id="seat-cost" type="hidden" value="6000">
         <div style="font-size:0.65rem;color:var(--text-quaternary);margin-top:3px;">Fixed &mdash; all-in, no usage limits</div>
       </div>
